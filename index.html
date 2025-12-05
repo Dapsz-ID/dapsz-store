@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dapsz Store - Panel Pterodactyl & VPS</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
+</head>
+<body>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-text">
+      <span class="loader-Dapsz">Dapsz</span><span class="loader-Store">Store</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">Dapsz<span>Store</span></a>
+        
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link">Beranda</a></li>
+          <li><a href="#features" class="nav-link">Fitur</a></li>
+          <li><a href="#pricing" class="nav-link">Paket</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="https://whatsapp.com/channel/0029Vb67ld37DAWxnYUQ0G06" target="_blank" class="nav-link">Channel</a></li>
+        </ul>
+        
+        <div class="nav-controls">
+          <a href="#pricing" class="nav-cta">Mulai Sekarang</a>
+          <button class="theme-toggle" id="theme-toggle" title="Toggle Theme">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="hamburger" id="hamburger" title="Toggle Menu">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="home">
+    <div class="container">
+      <h1 class="hero-title fade-in">Solusi Panel Pterodactyl & VPS Terbaik</h1>
+      <p class="hero-subtitle fade-in">Nikmati pengalaman hosting yang smooth dengan performa optimal dan dukungan teknis yang responsif untuk kebutuhan server Anda.</p>
+      
+      <div class="hero-badges fade-in">
+        <div class="badge">
+          <i class="fas fa-rocket"></i>
+          <span>High Performance</span>
+        </div>
+        <div class="badge">
+          <i class="fas fa-shield-alt"></i>
+          <span>DDoS Protection</span>
+        </div>
+        <div class="badge">
+          <i class="fas fa-headset"></i>
+          <span>24/7 Support</span>
+        </div>
+        <div class="badge">
+          <i class="fas fa-clock"></i>
+          <span>99.9% Uptime</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Features Section -->
+    <section id="features">
+      <div class="container">
+        <h2 class="section-title fade-in">Keunggulan Layanan <span>Kami</span></h2>
+        <p class="section-subtitle fade-in">Kami memberikan yang terbaik untuk mendukung project Anda dengan berbagai kelebihan unggulan.</p>
+        
+        <div class="features-grid">
+          <div class="feature-item fade-in">
+            <div class="feature-icon">
+              <i class="fas fa-tachometer-alt"></i>
+            </div>
+            <h3>Server Super Cepat</h3>
+            <p>Ditenagai oleh NVMe SSD yang memberikan kecepatan akses data yang luar biasa.</p>
+          </div>
+          
+          <div class="feature-item fade-in" data-delay="0.2">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>Bantuan Teknis 24 Jam</h3>
+            <p>Tim support kami selalu siap membantu kapanpun Anda butuhkan.</p>
+          </div>
+          
+          <div class="feature-item fade-in" data-delay="0.3">
+            <div class="feature-icon">
+              <i class="fas fa-cogs"></i>
+            </div>
+            <h3>Panel User-Friendly</h3>
+            <p>Kelola server dengan mudah melalui panel Pterodactyl yang modern.</p>
+          </div>
+          
+          <div class="feature-item fade-in" data-delay="0.4">
+            <div class="feature-icon">
+              <i class="fas fa-network-wired"></i>
+            </div>
+            <h3>Koneksi Stabil</h3>
+            <p>Jaringan berkualitas tinggi dengan latensi rendah untuk pengalaman terbaik.</p>
+          </div>
+          
+          <div class="feature-item fade-in" data-delay="0.5">
+            <div class="feature-icon">
+              <i class="fas fa-bolt"></i>
+            </div>
+            <h3>Uptime Konsisten</h3>
+            <p>Server yang selalu online dengan performa yang dapat diandalkan setiap saat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing">
+      <div class="container">
+        <h2 class="section-title fade-in">Paket Layanan <span>Terjangkau</span></h2>
+        <p class="section-subtitle fade-in">Pilih paket yang sesuai dengan kebutuhan Anda. Dapatkan performa optimal dengan harga bersahabat.</p>
+
+        <div class="package-toggle fade-in">
+          <button class="toggle-btn active" data-package="panel">
+            <i class="fas fa-server"></i> Panel Pterodactyl
+          </button>
+          <button class="toggle-btn" data-package="vps">
+            <i class="fas fa-cube"></i> Virtual Private Server
+          </button>
+        </div>
+
+        <!-- Panel Pterodactyl Packages -->
+        <div id="panel-package" class="package-container active">
+          <div class="packages">
+            <div class="package-card fade-in">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 1
+              </h3>
+              <p class="package-description">Paket dasar ideal untuk bot kecil atau project awal</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 1GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 2GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 100% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 5.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-1" data-paket-name="Packet 1" data-paket-price="5000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.1">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 2
+              </h3>
+              <p class="package-description">Cocok untuk bot menengah dengan traffic sedang</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 2GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 5GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 150% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 10.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-2" data-paket-name="Packet 2" data-paket-price="10000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card featured fade-in" data-delay="0.2">
+              <span class="package-badge">POPULAR</span>
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 3
+              </h3>
+              <p class="package-description">Pilihan tepat untuk bot dengan performa optimal</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 3GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 7GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 200% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 15.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-3" data-paket-name="Packet 3" data-paket-price="15000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.3">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 4
+              </h3>
+              <p class="package-description">Untuk kebutuhan yang membutuhkan resource lebih</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 4GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 10GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 250% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 20.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-4" data-paket-name="Packet 4" data-paket-price="20000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.4">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 5
+              </h3>
+              <p class="package-description">Paket power untuk projects yang membutuhkan performa tinggi</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 5GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 13GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 300% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 25.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-5" data-paket-name="Packet 5" data-paket-price="25000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.5">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 6
+              </h3>
+              <p class="package-description">Ideal untuk server dengan traffic padat</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 6GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 15GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 350% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 30.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-6" data-paket-name="Packet 6" data-paket-price="30000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.6">
+              <h3 class="package-name">
+                <i class="fas fa-server"></i> Packet 7
+              </h3>
+              <p class="package-description">Solusi enterprise dengan resource maksimal</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 7GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 20GB Disk Space</li>
+                <li><i class="fas fa-microchip"></i> 400% CPU</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 35.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="panel-7" data-paket-name="Packet 7" data-paket-price="35000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VPS Packages -->
+        <div id="vps-package" class="package-container">
+          <div class="packages">
+            <div class="package-card fade-in">
+              <h3 class="package-name">
+                <i class="fas fa-cube"></i> Paket 1
+              </h3>
+              <p class="package-description">VPS entry level dengan performa stabil untuk kebutuhan dasar</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 4GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 25GB NVMe</li>
+                <li><i class="fas fa-microchip"></i> 2 CPU Core</li>
+                <li><i class="fas fa-satellite-dish"></i> 4 TB Bandwidth</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 50.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="vps-1" data-paket-name="Paket 1" data-paket-price="50000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card fade-in" data-delay="0.1">
+              <h3 class="package-name">
+                <i class="fas fa-cube"></i> Paket 2
+              </h3>
+              <p class="package-description">VPS mid-range cocok untuk bisnis dan project menengah</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 8GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 50GB NVMe</li>
+                <li><i class="fas fa-microchip"></i> 4 CPU Core</li>
+                <li><i class="fas fa-satellite-dish"></i> 4 TB Bandwidth</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 70.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="vps-2" data-paket-name="Paket 2" data-paket-price="70000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+
+            <div class="package-card featured fade-in" data-delay="0.2">
+              <span class="package-badge">TERBAIK</span>
+              <h3 class="package-name">
+                <i class="fas fa-cube"></i> Paket 3
+              </h3>
+              <p class="package-description">VPS high-performance untuk kebutuhan enterprise</p>
+              <ul class="package-specs">
+                <li><i class="fas fa-memory"></i> 16GB RAM</li>
+                <li><i class="fas fa-hdd"></i> 100GB NVMe</li>
+                <li><i class="fas fa-microchip"></i> 6 CPU Core</li>
+                <li><i class="fas fa-satellite-dish"></i> 8 TB Bandwidth</li>
+                <li><i class="fas fa-shield-alt"></i> DDoS Protection</li>
+              </ul>
+              <div class="price">Rp 140.000<span class="price-period">/ bulan</span></div>
+              <button class="buy-btn" data-paket-id="vps-3" data-paket-name="Paket 3" data-paket-price="140000">
+                <i class="fas fa-shopping-cart"></i> Pesan Sekarang
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+      <div class="container">
+        <h2 class="section-title fade-in">Pertanyaan <span>Umum</span></h2>
+        <div class="faq-container">
+          <div class="faq-item fade-in">
+            <button class="faq-question">
+              <span>Metode pembayaran apa saja yang diterima?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Kami menerima pembayaran melalui QRIS yang mencakup semua dompet digital seperti Dana, OVO, GoPay, dan juga mobile banking.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in" data-delay="0.1">
+            <button class="faq-question">
+              <span>Berapa lama proses aktivasi server setelah pembayaran?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Server akan langsung aktif dalam hitungan menit setelah pembayaran Anda berhasil dikonfirmasi.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in" data-delay="0.2">
+            <button class="faq-question">
+              <span>Apakah ada kebijakan refund?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Kami tidak menyediakan refund setelah server diaktifkan. Namun, kami memberikan garansi layanan sesuai ketentuan yang berlaku.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in" data-delay="0.3">
+            <button class="faq-question">
+              <span>Apakah layanan bisa diperpanjang?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Tentu, layanan bisa diperpanjang kapan saja sebelum masa aktif habis. Cukup hubungi admin untuk memperpanjang masa aktif server Anda.</p>
+            </div>
+          </div>
+
+          <div class="faq-item fade-in" data-delay="0.4">
+            <button class="faq-question">
+              <span>Bagaimana cara mendapatkan bantuan teknis?</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Anda dapat menghubungi tim support kami melalui WhatsApp yang tersedia 24/7 untuk bantuan teknis.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <h2 class="footer-logo">Dapsz<span>Store</span></h2>
+      <p>Solusi hosting Panel Pterodactyl & VPS terpercaya.</p>
+      <div class="social-links">
+        <a href="https://wa.me/6282197991725" target="_blank" aria-label="WhatsApp">
+          <i class="fab fa-whatsapp"></i>
+        </a>
+      </div>
+      <p class="copyright">© 2025 Dapsz Store. All rights reserved.</p>
+      <p class="admin-hint">
+        <i class="fas fa-user-shield"></i> Admin Panel: Login Required
+      </p>
+      <div class="admin-login-trigger">
+        <button class="btn-admin-login" id="adminLoginTrigger">
+          <i class="fas fa-user-shield"></i>
+          Admin Login
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Payment Modal -->
+  <div class="modal-overlay" id="paymentModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2 id="modalTitle">Informasi Pembayaran</h2>
+        <button class="modal-close" id="modalClose" aria-label="Close">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div id="modalBody">
+        <!-- Dynamic content will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Login Modal -->
+  <div class="modal-overlay" id="adminLoginModal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>
+          <i class="fas fa-user-shield"></i> Admin Login
+        </h2>
+        <button class="modal-close" id="adminLoginClose" aria-label="Close">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <div id="adminLoginBody">
+        <form id="adminLoginForm">
+          <div class="form-group">
+            <label for="adminUsername">Username</label>
+            <input type="text" id="adminUsername" name="username" required placeholder="Masukkan username">
+          </div>
+
+          <div class="form-group">
+            <label for="adminPassword">Password</label>
+            <input type="password" id="adminPassword" name="password" required placeholder="Masukkan password">
+          </div>
+
+          <div class="form-group">
+            <label class="checkbox-container">
+              <input type="checkbox" id="rememberMe" name="rememberMe">
+              <span class="checkmark"></span>
+              Remember me
+            </label>
+          </div>
+
+          <div class="btn-group">
+            <button type="button" class="btn btn-secondary" onclick="closeAdminLogin()">Batal</button>
+            <button type="submit" class="btn btn-primary">
+              <i class="fas fa-sign-in-alt"></i> Login
+            </button>
+          </div>
+        </form>
+
+        <div class="admin-help">
+          <p><i class="fas fa-info-circle"></i> Default credentials:</p>
+          <div class="default-creds">
+            <strong>Username:</strong> dapsz121<br>
+            <strong>Password:</strong> dapsz082
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Admin Panel -->
+  <div class="admin-panel" id="adminPanel">
+    <div class="admin-content">
+      <div class="admin-header">
+        <h2>
+          <i class="fas fa-cog"></i> Admin Panel - Kelola Pesanan
+        </h2>
+        <div class="admin-header-controls">
+          <span class="admin-welcome">Welcome, Admin!</span>
+          <button class="admin-logout" id="adminLogout" title="Logout">
+            <i class="fas fa-sign-out-alt"></i>
+          </button>
+          <button class="admin-close" id="adminClose" aria-label="Close">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+      </div>
+      <div id="adminOrders">
+        <!-- Orders will be loaded here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <div class="toast-content">
+      <i class="fas fa-check-circle"></i>
+      <span id="toastMessage">Success!</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
